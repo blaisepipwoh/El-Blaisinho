@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Bambili Hostle Hub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+   
+    <!-- Font Awesome for GPS icon -->
+    <link rel="stylesheet" href="https: //cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css"/>
+     
+  </head>
+
+  <body>
+    <!-- Sidebar -->
+    <div id="mySidebar" class="sidebar">
+        <span class="closebtn" onclick="closeNav()">&times;</span>
+        <a href="#News">Recent News</a>
+    </div>
+    <header>
+      <!--Left: Menu icon-->
+      <div class="header-left">
+        <div class="menu-icon" onclick="openNav()">&#9776;</div>
+      </div>
+
+      <!---Center: BH2-->
+      <div class="header-center">BH<sup>2</sup></div>
+
+      <!--Right: GPS icon-->
+      <div class="header-right">
+        <a class="gps-icon" href="https://www.google.com/maps/place/Bambili,+Cameroon" target="_blank" title="View on Google
+         Maps"><i class="fas fa-map-marker-alt"></i> </a>
+      </div>
+    </header>
+
+    <main>
+      <h3>Welcome to the website Bambili Hostel Hub! We're excited to help you find a great place to call home this academic year.</h3><br><br><br>
+      
+      <div class="carousel">
+        <div class="carousel-track-container">
+          <div class="carousel-track" id="slider">
+            <img class="slide" src="pic_R1.jpg" alt="Image 1" />
+            <img class="slide" src="pic_R2.jpg" alt="Image 2" />
+            <img class="slide" src="Ggp_R1.jpg" alt="Image 3" />
+          </div>
+        </div>
+        <button class="arrow left" onclick="moveSlide(-1)">&#10094;</button>
+        <button class="arrow right" onclick="moveSlide(1)">&#10095;</button>
+      </div>
+
+      <p><br><br><h3><u>Problem faced by students:</u></h3> <br>
+        Navigating accommodation options in Bambili is a significant challenge for students, especially new students. Upon arrival, they
+         lack crucial information regarding available hostels, including thier <b>precise locations, current pricing,
+          room sizes,</b> and <b>overall suitability</b>. This information gap leads to considerable stress, wasted time
+          and the potential for students to settle for unsuitable or overpriced lodging, negatively impacting their initial
+          experience and academic focus in Bambili.<br><br>
+      </p>
+
+      <h3><u>Solution</u></h3><br>
+      <p>
+        To address this critical need, we propose developing a comprehensive web platform designed to centralize and make 
+        accessible all vital information about student-hostels in Bambili. This platform will feature:
+          .<li>Detailed Hostel profiles: Each listing will include high-quality images, precise GPS coordinates for easy
+            navigation, and detailed descriptions of facilities and amenities.
+          </li>
+          .<li>Pricing and Room Details: Clearly display current rental prices for various room sizes(example: single,
+            double, self-contained), allowing students to compare options effectively.
+          </li>
+          .<li>Advanced Search and Filtering: students will be able to filter hostels based on criteria such as price range,
+            room type, proximity to specific landmarks (example: University gates) and available 
+            amenities (example: WI-FI, private bathrooms).
+          </li><br><br>
+        Feel free to reach out at blaisepipwoh@gmail.com if you have any questions!<br><br>
+        <b>To see the various Bambili Hostels, click any of the Hostle name below:</b><br><br>
+        <a href="GGP.html">God Grace Palace Hostel</a><br><br>
+        <a href="Andy.html">Andy's Hostel</a><br><br>
+        <a href="wisd_city.html">Wisdom City</a><br><br>
+      </p>
+
+      <section id="News">
+        <p>
+            <u>Recent News</u><br>It is Holiday time for university students in Bambili. The first semester exams in the 
+            university of Bamenda have been written and a one month, two weeks break have been given.
+            The population of Bambili have drastically reduced by 30% and some stores are closed, but everything will
+            come back to normal as soon as school resumes. This moment is the moment where Hostel Owners receives New
+            members or students.<br><br><br><u>Learn about Bambili</u><br>Bambili is a populated place in the Mezam Division, 
+            within the Tubah Subdivision of the North-West Region of Cameroon. It is situated about 13 to 16 kilometers 
+            northeast of Bamenda, the main city of the region. Bambili is located in the volcanic Bamenda Highlands (part 
+            of the Cameroon volcanic Line). Its high altitude, approximately 1,558 meters (about 5,112 feet) above sea level, 
+            gives it a pleasant climate that is generally considered well-removed from the intense heat of the coastal regions. 
+            The surrounding area is characterized by a sloping, scenic landscape with extensive views of surrounding hills, and 
+            is a mix of savanna country and agricultural land where temperate zone vegetables like potatoes and cabbage are grown. 
+            In Bambili, a notable natural attraction is the Bambili Waterfall, a serene spot in the town that cascades down rocky cliffs, 
+            surrounded by lush foliage.  
+        </p>
+      </section>
+    </main>
+
+    <footer>
+        &copy; 2025 Bambili Hostel Hub
+    </footer>
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
